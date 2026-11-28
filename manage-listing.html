@@ -13,35 +13,23 @@
 <body>
 
     <!-- Shared Navigation -->
-    <header>
-        <nav class="site-nav" aria-label="Main navigation">
-
-            <!-- Website Logo -->
-            <a href="index.html">TTU Marketplace</a>
-
-            <!-- Search Bar -->
-            <input type="search" name="search" placeholder="Search marketplace..."
-                aria-label="Search marketplace listings">
-
-            <!-- Navigation Links -->
-            <a href="index.html" aria-current="page">
-                Marketplace
-            </a>
-
-            <a href="saved.html">Saved</a>
-
-            <a href="messages.html">Messages</a>
-
-            <a href="profile.html">Profile</a>
-
-            <!-- Sell Item -->
-            <a href="create-listing.html">Sell Item</a>
-
-        </nav>
-    </header>
+    <a class="skip-link" href="#main">Skip to content</a>
+<header>
+<nav class="site-nav" aria-label="Main navigation">
+<a href="index.html">TTU Marketplace</a>
+<form action="index.html" role="search">
+<input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace">
+</form>
+<a href="index.html">Marketplace</a>
+<a href="saved.html">Saved</a>
+<a href="messages.html">Messages</a>
+<a href="profile.html">Profile</a>
+<a href="create-listing.html">Sell Item</a>
+</nav>
+</header>
 
     <!-- Main Content -->
-    <main class="manage-listing-page">
+    <main id="main" class="manage-listing-page">
 
         <h1>Manage Listing</h1>
 
@@ -108,19 +96,19 @@
 
     <!-- Shared Footer -->
     <footer class="site-footer">
-
-        <div class="footer-content">
-
-            <p>&copy; 2026 TTU Marketplace.</p>
-
-            <p>
-                A student-developed marketplace project
-                for the Texas Tech community.
-            </p>
-
-        </div>
-
-    </footer>
+<div class="footer-content">
+<p>&copy; 2026 TTU Marketplace · Team Beta4</p>
+<p>A student-developed marketplace for the Texas Tech community.</p>
+<nav aria-label="More pages">
+<a href="browse-map.html">Campus map</a> · <a href="reviews.html">Reviews</a> · <a href="settings.html">Settings</a> · <a href="sign-in.html">Sign in</a>
+</nav>
+<p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, or purchases.</p>
+</div>
+</footer>
+<p id="notice" class="notice" role="status" hidden>
+</p>
+<script src="js/app.js" defer>
+</script>
 
 </body>
 

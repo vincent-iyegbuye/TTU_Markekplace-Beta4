@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<!-- Original page responsibility: Robert. Standardized for Milestone 2 integration; see INTEGRATION.md. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saved items | TTU Marketplace</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+<nav class="site-nav" aria-label="Main navigation">
+<a href="index.html">TTU Marketplace</a>
+<form action="index.html" role="search">
+<input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace">
+</form>
+<a href="index.html">Marketplace</a>
+<a href="saved.html" aria-current="page">Saved</a>
+<a href="messages.html">Messages</a>
+<a href="profile.html">Profile</a>
+<a href="create-listing.html">Sell Item</a>
+</nav>
+</header>
+<main id="main" class="standard-page">
+<nav class="account-nav" aria-label="Account">
+<a href="profile.html">My profile</a>
+<a href="saved.html" aria-current="page">Saved items</a>
+<a href="reviews.html">Reviews</a>
+<a href="settings.html">Settings</a>
+</nav>
+<div class="page-intro">
+<p class="eyebrow">TTU MARKETPLACE</p>
+<h1>Saved for later.</h1>
+<p>Keep your favorite campus finds in one place.</p>
+</div>
+<p id="saved-count" role="status">
+</p>
+<div class="product-grid" id="saved-grid">
+</div>
+<div class="panel" id="empty-saved" hidden>
+<h2>No saved items yet</h2>
+<p>Use Save on a listing to add it here.</p>
+<a class="button" href="index.html#listings">Browse listings</a>
+</div>
+</main>
+<footer class="site-footer">
+<div class="footer-content">
+<p>&copy; 2026 TTU Marketplace · Team Beta4</p>
+<p>A student-developed marketplace for the Texas Tech community.</p>
+<nav aria-label="More pages">
+<a href="browse-map.html">Campus map</a> · <a href="reviews.html">Reviews</a> · <a href="settings.html">Settings</a> · <a href="sign-in.html">Sign in</a>
+</nav>
+<p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, or purchases.</p>
+</div>
+</footer>
+<p id="notice" class="notice" role="status" hidden>
+</p>
+<script src="js/app.js" defer>
+</script>
+</body>
+</html>
