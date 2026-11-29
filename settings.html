@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- Original page responsibility: Matthew (integration-authored implementation). Final integration and interactions: Vincent. See CONTRIBUTIONS.md. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TTU Marketplace — a student-built campus marketplace demonstration.">
+  <title>Settings | TTU Marketplace</title>
+  <link rel="icon" href="images/figma/cart.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/marketplace.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
+  <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU Marketplace</a>
+  <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace"></form>
+  <div class="nav-links"><a href="index.html">Marketplace</a><a href="saved.html">Saved</a><a href="messages.html">Messages</a><a href="profile.html">Profile</a></div>
+  <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
+</nav></header>
+<main id="main" class="account-layout">
+<aside class="account-sidebar"><h2>Account</h2><nav aria-label="Account"><a href="profile.html">My Profile</a><a href="saved.html">Saved Items</a><a href="reviews.html">Reviews</a><a href="settings.html" aria-current="page">Settings</a></nav></aside>
+<div class="account-content">
+  <div class="page-intro"><h1>Settings</h1><p>Manage your account, notifications, and marketplace preferences.</p></div>
+  <div class="settings-grid">
+    <section class="panel settings-card"><h2>Account</h2><p><strong data-profile-name>Pete Peterson</strong></p><p data-profile-email>pete.peterson@ttu.edu</p><p class="student-label">Demo student profile</p><button type="button" class="button secondary" id="edit-profile">Edit Profile</button></section>
+    <section class="panel settings-card"><h2>Notifications</h2><label class="toggle-row">New messages<input type="checkbox" role="switch" data-preference="messages" checked></label><label class="toggle-row">Meetup updates<input type="checkbox" role="switch" data-preference="meetups" checked></label><label class="toggle-row">Listing activity<input type="checkbox" role="switch" data-preference="listings" checked></label><p class="field-help">Preferences saved for this demo.</p></section>
+    <section class="panel settings-card"><h2>Marketplace Preferences</h2><label>Default campus pickup spot<select id="default-pickup"><option>Student Union Building</option><option>Library Entrance</option><option>Rec Center</option></select></label><p class="field-help">Used when you create a listing or arrange a meetup.</p></section>
+    <section class="panel settings-card"><h2>Privacy &amp; Safety</h2><button type="button" class="settings-row" data-info="blocked">Blocked users <span>View</span></button><button type="button" class="settings-row" data-info="reported">Reported listings <span>View</span></button><button type="button" class="settings-row" data-info="security">Account security <span>View</span></button></section>
+  </div>
+  <button type="button" class="button logout" id="logout">Log Out</button>
+</div>
+<dialog id="profile-dialog"><div class="dialog-heading"><h2>Edit profile</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close profile editor">×</button></div><form id="settings-form" class="stack"><label>Display name<input name="name" required maxlength="60"></label><label>Demo email<input name="email" type="email" maxlength="120" required></label><label>Major<input name="major" maxlength="80" placeholder="e.g., Computer Science"></label><label>Usual pickup location<select name="location"><option>Student Union Building</option><option>Library Entrance</option><option>Rec Center</option></select></label><p class="form-error" id="profile-error" role="alert"></p><button class="button" type="submit">Save Profile</button></form></dialog>
+</main>
+<footer class="site-footer">
+  <div><strong>TTU Marketplace</strong><p>A student-developed marketplace for the Texas Tech community.</p></div>
+  <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
+  <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or student verification.</p>
+  <p class="copyright">© 2026 Team Beta4</p>
+</footer>
+<p id="notice" class="notice" role="status" hidden></p>
+<noscript><p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page layouts remain available.</p></noscript>
+<dialog id="info-dialog"><div class="dialog-heading"><h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close dialog">×</button></div><div id="info-content"></div></dialog>
+</body>
+</html>

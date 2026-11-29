@@ -1,248 +1,38 @@
 <!DOCTYPE html>
-<!-- Vincent - Home / Marketplace Page -->
+<!-- Original page responsibility: Vincent. Final integration and interactions: Vincent. See CONTRIBUTIONS.md. -->
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TTU Marketplace</title>
-
-    <link rel="stylesheet" href="css/styles.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TTU Marketplace — a student-built campus marketplace demonstration.">
+  <title>Marketplace | TTU Marketplace</title>
+  <link rel="icon" href="images/figma/cart.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/marketplace.js" defer></script>
+  <script src="js/app.js" defer></script>
 </head>
-
 <body>
-
-    <header>
-
-
-        <nav class="site-nav" aria-label="Main navigation">
-
-            <!-- Website logo -->
-            <a href="index.html">TTU Marketplace</a>
-
-            <!-- Search bar -->
-            <input type="search" name="search" placeholder="Search textbooks, furniture, electronics..."
-                aria-label="Search marketplace listings">
-
-            <!-- Navigation links -->
-            <a href="index.html" aria-current="page">Marketplace</a>
-            <a href="saved.html">Saved</a>
-            <a href="messages.html">Messages</a>
-            <a href="profile.html">Profile</a>
-
-            <!-- Sell item button -->
-            <a href="create-listing.html">Sell Item</a>
-        </nav>
-
-    </header>
-
-
-    <main class="home-page">
-
-
-        <section class="hero">
-            <div class="hero-content">
-                <h1>Buy. Sell. Trade. All on Campus.</h1>
-
-                <p>
-                    A safer and easier marketplace built for
-                    Texas Tech students.
-                </p>
-
-                <div class="hero-actions">
-                    <a href="browse.html">Browse Listings</a>
-                    <a href="browse-map.html">Browse by Map</a>
-                </div>
-            </div>
-
-            <p class="hero-features">
-                Verified TTU students &bull;
-                Campus pickup &bull;
-                Clear item condition
-            </p>
-        </section>
-
-        <!-- Marketplace Categories -->
-        <section class="categories">
-            <h2>Browse by category</h2>
-
-            <div class="category-grid">
-                <a href="browse.html" class="category-card">
-                    <span class="category-icon" aria-hidden="true">📚</span>
-                    <span>Books</span>
-                </a>
-
-                <a href="browse.html" class="category-card">
-                    <span class="category-icon" aria-hidden="true">💻</span>
-                    <span>Electronics</span>
-                </a>
-
-                <a href="browse.html" class="category-card">
-                    <span class="category-icon" aria-hidden="true">🪑</span>
-                    <span>Furniture</span>
-                </a>
-
-                <a href="browse.html" class="category-card">
-                    <span class="category-icon" aria-hidden="true">👕</span>
-                    <span>Clothing</span>
-                </a>
-
-                <a href="browse.html" class="category-card">
-                    <span class="category-icon" aria-hidden="true">✏️</span>
-                    <span>School Supplies</span>
-                </a>
-
-                <a href="browse.html" class="category-card">
-                    <span class="category-icon" aria-hidden="true">🏠</span>
-                    <span>Dorm &amp; Living</span>
-                </a>
-
-                <a href="browse.html" class="category-card">
-                    <span class="category-icon" aria-hidden="true">📦</span>
-                    <span>Other</span>
-                </a>
-            </div>
-        </section>
-
-        <!-- Featured Listings -->
-        <section class="featured-listings">
-            <div class="featured-header">
-                <h2>Featured listings</h2>
-
-                <div class="listing-filters">
-                    <select aria-label="Filter by price">
-                        <option value="">Price</option>
-                    </select>
-
-                    <select aria-label="Filter by condition">
-                        <option value="">Condition</option>
-                    </select>
-
-                    <select aria-label="Filter by category">
-                        <option value="">Category</option>
-                    </select>
-
-                    <select aria-label="Sort listings">
-                        <option value="newest">Newest</option>
-                    </select>
-                </div>
-            </div>
-
-            <div class="product-grid">
-
-                <article class="product-card">
-
-                    <div class="product-image">
-                        <img src="images/macbook.png" alt="MacBook Air M2 laptop">
-                    </div>
-
-                    <div class="product-info">
-                        <button type="button" class="favorite-btn" aria-label="Save MacBook Air M2 to favorites">
-                            ♡
-                        </button>
-                        <h3>
-                            <a href="listing-details.html">
-                                MacBook Air M2
-                            </a>
-                        </h3>
-                        <p class="product-price">$650</p>
-                        <span class="condition good">Good</span>
-                    </div>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="images/textbook.png" alt="Calculus Textbook">
-                    </div>
-                    <div class="product-info">
-                        <button type="button" class="favorite-btn" aria-label="Save Calculus Textbook to favorites">
-                            ♡
-                        </button>
-                        <h3>
-                            <a href="listing-details.html">
-                                Calculus Textbook
-                            </a>
-                        </h3>
-                        <p class="product-price">$35</p>
-                        <span class="condition like-new">Like New</span>
-                    </div>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="images/chair.png" alt="Desk Chair">
-                    </div>
-                    <div class="product-info">
-                        <button type="button" class="favorite-btn" aria-label="Save Desk Chair to favorites">
-                            ♡
-                        </button>
-                        <h3>
-                            <a href="listing-details.html">
-                                Desk Chair
-                            </a>
-                        </h3>
-                        <p class="product-price">$45</p>
-                        <span class="condition good">Good</span>
-                    </div>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="images/fridge.png" alt="Mini Fridge">
-                    </div>
-                    <div class="product-info">
-                        <button type="button" class="favorite-btn" aria-label="Save Mini Fridge to favorites">
-                            ♡
-                        </button>
-                        <h3>
-                            <a href="listing-details.html">
-                                Mini Fridge
-                            </a>
-                        </h3>
-                        <p class="product-price">$90</p>
-                        <span class="condition fair">Fair</span>
-                    </div>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="images/hoodie.png" alt="TTU Hoodie">
-                    </div>
-                    <div class="product-info">
-                        <button type="button" class="favorite-btn" aria-label="Save TTU Hoodie to favorites">
-                            ♡
-                        </button>
-                        <h3>
-                            <a href="listing-details.html">
-                                TTU Hoodie
-                            </a>
-                        </h3>
-                        <p class="product-price">$30</p>
-                        <span class="condition like-new">Like New</span>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-
-
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="footer-content">
-            <p>&copy; 2026 TTU Marketplace.</p>
-
-            <p>
-                A student-developed marketplace project
-                for the Texas Tech community.
-            </p>
-        </div>
-    </footer>
-
-
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
+  <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU Marketplace</a>
+  <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace"></form>
+  <div class="nav-links"><a href="index.html" aria-current="page">Marketplace</a><a href="saved.html">Saved</a><a href="messages.html">Messages</a><a href="profile.html">Profile</a></div>
+  <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
+</nav></header>
+<main id="main" class="home-page">
+<section class="hero"><div class="hero-content"><h1>Buy. Sell. Trade.<br>All on Campus.</h1><p>A safer and easier marketplace built for<br class="desktop-break"> Texas Tech students.</p><div class="action-row"><a class="button" href="#listings">Browse Listings</a><a class="button" href="browse-map.html">Browse by Map</a></div></div><p class="hero-features">Built for TTU students · Campus pickup · Clear item condition</p></section>
+<section class="categories"><h2>Browse by category</h2><div class="category-grid"><a class="category-card" href="index.html?category=Books#listings" data-category="Books"><img src="images/figma/category-red.svg" alt=""><span>Books</span></a><a class="category-card" href="index.html?category=Electronics#listings" data-category="Electronics"><img src="images/figma/category-dark.svg" alt=""><span>Electronics</span></a><a class="category-card" href="index.html?category=Furniture#listings" data-category="Furniture"><img src="images/figma/category-red.svg" alt=""><span>Furniture</span></a><a class="category-card" href="index.html?category=Clothing#listings" data-category="Clothing"><img src="images/figma/category-dark.svg" alt=""><span>Clothing</span></a><a class="category-card" href="index.html?category=School%20Supplies#listings" data-category="School Supplies"><img src="images/figma/category-red.svg" alt=""><span>School Supplies</span></a><a class="category-card" href="index.html?category=Dorm%20%26%20Living#listings" data-category="Dorm &amp; Living"><img src="images/figma/category-dark.svg" alt=""><span>Dorm &amp; Living</span></a><a class="category-card" href="index.html?category=Other#listings" data-category="Other"><img src="images/figma/category-red.svg" alt=""><span>Other</span></a>
+</div></section>
+<section id="listings" class="featured-listings"><div class="section-heading"><h2>Featured listings</h2><div class="listing-filters"><select id="price-filter" aria-label="Filter by price"><option value="">Price</option><option value="25">$25 or less</option><option value="50">$50 or less</option><option value="100">$100 or less</option></select><select id="condition-filter" aria-label="Filter by condition"><option value="">Condition</option><option>Like New</option><option>Good</option><option>Fair</option></select><select id="category-filter" aria-label="Filter by category"><option value="">Category</option><option>Books</option><option>Electronics</option><option>Furniture</option><option>Clothing</option><option>School Supplies</option><option>Dorm &amp; Living</option><option>Other</option></select><select id="sort-filter" aria-label="Sort listings"><option value="newest">Newest</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div><p class="result-count muted" id="result-count" role="status"></p><div class="product-grid" id="market-grid"></div><section class="empty-state" id="empty-market" hidden><h3>No listings found</h3><p>Try a different search or clear your filters.</p><button type="button" class="button secondary" id="clear-filters">Clear filters</button></section></section>
+</main>
+<footer class="site-footer">
+  <div><strong>TTU Marketplace</strong><p>A student-developed marketplace for the Texas Tech community.</p></div>
+  <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
+  <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or student verification.</p>
+  <p class="copyright">© 2026 Team Beta4</p>
+</footer>
+<p id="notice" class="notice" role="status" hidden></p>
+<noscript><p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page layouts remain available.</p></noscript>
+<dialog id="info-dialog"><div class="dialog-heading"><h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close dialog">×</button></div><div id="info-content"></div></dialog>
 </body>
-
 </html>
