@@ -1,36 +1,83 @@
 <!DOCTYPE html>
-<!-- Original page responsibility: Vincent. Final integration and interactions: Vincent. See CONTRIBUTIONS.md. -->
+<!--  Vincent. Final integration and interactions: Vincent. -->
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="TTU Marketplace — a student-built campus marketplace demonstration.">
-  <title>Messages | TTU Marketplace</title>
-  <link rel="icon" href="images/figma/cart.png">
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/marketplace.js" defer></script>
-  <script src="js/app.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="TTU Marketplace — a student-built campus marketplace demonstration.">
+    <title>Messages | TTU Marketplace</title>
+    <link rel="icon" href="images/figma/cart.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/marketplace.js" defer></script>
+    <script src="js/app.js" defer></script>
 </head>
+
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
-  <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU Marketplace</a>
-  <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace"></form>
-  <div class="nav-links"><a href="index.html">Marketplace</a><a href="saved.html">Saved</a><a href="messages.html" aria-current="page">Messages</a><a href="profile.html">Profile</a></div>
-  <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
-</nav></header>
-<main id="main" class="messages-page">
-<aside class="conversation-sidebar"><h1>Messages</h1><nav aria-label="Conversations" id="conversation-list"><button type="button" class="conversation-item active" data-conversation="sarah" aria-pressed="true"><span class="conversation-avatar">ST</span><span><strong>Sarah Thompson</strong><small>MacBook Air M2</small></span></button><button type="button" class="conversation-item" data-conversation="david" aria-pressed="false"><span class="conversation-avatar">DK</span><span><strong>David Kim</strong><small>Marketplace message</small></span></button><button type="button" class="conversation-item" data-conversation="alex" aria-pressed="false"><span class="conversation-avatar">AR</span><span><strong>Alex Rivera</strong><small>Marketplace message</small></span></button><button type="button" class="conversation-item" data-conversation="emily" aria-pressed="false"><span class="conversation-avatar">EC</span><span><strong>Emily Chen</strong><small>Marketplace message</small></span></button></nav></aside>
-<section class="chat-panel" aria-label="Demo conversation"><div class="chat-header"><h2>Sarah Thompson</h2><p class="student-label">Sample student conversation</p></div><a class="chat-item-summary" href="listing-details.html?id=macbook">MacBook Air M2 · $650</a><div class="message-history" role="log" aria-label="Conversation messages" aria-live="polite"></div><form class="message-composer"><label class="sr-only" for="message-input">Message</label><input id="message-input" name="message" placeholder="Type a message…" maxlength="1000" required autocomplete="off"><button class="button send-btn" type="submit">Send</button><a class="button" id="message-pickup" href="campus-pickup.html">Arrange Campus Pickup</a></form><p class="field-help">Demo conversation. Your messages are saved only in this browser.</p></section>
-</main>
-<footer class="site-footer">
-  <div><strong>TTU Marketplace</strong><p>A student-developed marketplace for the Texas Tech community.</p></div>
-  <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
-  <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or student verification.</p>
-  <p class="copyright">© 2026 Team Beta4</p>
-</footer>
-<p id="notice" class="notice" role="status" hidden></p>
-<noscript><p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page layouts remain available.</p></noscript>
-<dialog id="info-dialog"><div class="dialog-heading"><h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close dialog">×</button></div><div id="info-content"></div></dialog>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU
+                Marketplace</a>
+            <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…"
+                    aria-label="Search marketplace"></form>
+            <div class="nav-links"><a href="index.html">Marketplace</a><a href="saved.html">Saved</a><a
+                    href="messages.html" aria-current="page">Messages</a><a href="profile.html">Profile</a></div>
+            <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
+        </nav>
+    </header>
+    <main id="main" class="messages-page">
+        <aside class="conversation-sidebar">
+            <h1>Messages</h1>
+            <nav aria-label="Conversations" id="conversation-list"><button type="button"
+                    class="conversation-item active" data-conversation="sarah" aria-pressed="true"><span
+                        class="conversation-avatar">ST</span><span><strong>Sarah Thompson</strong><small>MacBook Air
+                            M2</small></span></button><button type="button" class="conversation-item"
+                    data-conversation="david" aria-pressed="false"><span
+                        class="conversation-avatar">DK</span><span><strong>David Kim</strong><small>Marketplace
+                            message</small></span></button><button type="button" class="conversation-item"
+                    data-conversation="alex" aria-pressed="false"><span
+                        class="conversation-avatar">AR</span><span><strong>Alex Rivera</strong><small>Marketplace
+                            message</small></span></button><button type="button" class="conversation-item"
+                    data-conversation="emily" aria-pressed="false"><span
+                        class="conversation-avatar">EC</span><span><strong>Emily Chen</strong><small>Marketplace
+                            message</small></span></button></nav>
+        </aside>
+        <section class="chat-panel" aria-label="Demo conversation">
+            <div class="chat-header">
+                <h2>Sarah Thompson</h2>
+                <p class="student-label">Sample student conversation</p>
+            </div><a class="chat-item-summary" href="listing-details.html?id=macbook">MacBook Air M2 · $650</a>
+            <div class="message-history" role="log" aria-label="Conversation messages" aria-live="polite"></div>
+            <form class="message-composer"><label class="sr-only" for="message-input">Message</label><input
+                    id="message-input" name="message" placeholder="Type a message…" maxlength="1000" required
+                    autocomplete="off"><button class="button send-btn" type="submit">Send</button><a class="button"
+                    id="message-pickup" href="campus-pickup.html">Arrange Campus Pickup</a></form>
+            <p class="field-help">Demo conversation. Your messages are saved only in this browser.</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div><strong>TTU Marketplace</strong>
+            <p>A student-developed marketplace for the Texas Tech community.</p>
+        </div>
+        <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a
+                href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
+        <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or
+            student verification.</p>
+        <p class="copyright">© 2026 Team Beta4</p>
+    </footer>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <noscript>
+        <p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page
+            layouts remain available.</p>
+    </noscript>
+    <dialog id="info-dialog">
+        <div class="dialog-heading">
+            <h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog
+                aria-label="Close dialog">×</button>
+        </div>
+        <div id="info-content"></div>
+    </dialog>
 </body>
+
 </html>

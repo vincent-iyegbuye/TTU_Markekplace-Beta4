@@ -1,35 +1,65 @@
 <!DOCTYPE html>
-<!-- Original page responsibility: Vincent. Final integration and interactions: Vincent. See CONTRIBUTIONS.md. -->
+<!--  Vincent. Final integration and interactions: Vincent -->
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="TTU Marketplace — a student-built campus marketplace demonstration.">
-  <title>Listing Published | TTU Marketplace</title>
-  <link rel="icon" href="images/figma/cart.png">
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/marketplace.js" defer></script>
-  <script src="js/app.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="TTU Marketplace — a student-built campus marketplace demonstration.">
+    <title>Listing Published | TTU Marketplace</title>
+    <link rel="icon" href="images/figma/cart.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/marketplace.js" defer></script>
+    <script src="js/app.js" defer></script>
 </head>
+
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
-  <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU Marketplace</a>
-  <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace"></form>
-  <div class="nav-links"><a href="index.html">Marketplace</a><a href="saved.html">Saved</a><a href="messages.html">Messages</a><a href="profile.html">Profile</a></div>
-  <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
-</nav></header>
-<main id="main" class="standard-page confirmation-page">
-<section class="panel confirmation"><span class="success-mark" aria-hidden="true">✓</span><h1 id="published-title">Your item is live!</h1><p class="muted published-description">Your listing is now visible in this browser’s demo marketplace.</p><div class="summary-box published-item"><h2>MacBook Air M2</h2><p>$650 · Good</p></div><div class="action-row"><a class="button published-view" href="listing-details.html">View Listing</a><a class="button secondary published-manage" href="manage-listing.html">Manage Listing</a></div></section>
-</main>
-<footer class="site-footer">
-  <div><strong>TTU Marketplace</strong><p>A student-developed marketplace for the Texas Tech community.</p></div>
-  <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
-  <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or student verification.</p>
-  <p class="copyright">© 2026 Team Beta4</p>
-</footer>
-<p id="notice" class="notice" role="status" hidden></p>
-<noscript><p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page layouts remain available.</p></noscript>
-<dialog id="info-dialog"><div class="dialog-heading"><h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close dialog">×</button></div><div id="info-content"></div></dialog>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU
+                Marketplace</a>
+            <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…"
+                    aria-label="Search marketplace"></form>
+            <div class="nav-links"><a href="index.html">Marketplace</a><a href="saved.html">Saved</a><a
+                    href="messages.html">Messages</a><a href="profile.html">Profile</a></div>
+            <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
+        </nav>
+    </header>
+    <main id="main" class="standard-page confirmation-page">
+        <section class="panel confirmation"><span class="success-mark" aria-hidden="true">✓</span>
+            <h1 id="published-title">Your item is live!</h1>
+            <p class="muted published-description">Your listing is now visible in this browser’s demo marketplace.</p>
+            <div class="summary-box published-item">
+                <h2>MacBook Air M2</h2>
+                <p>$650 · Good</p>
+            </div>
+            <div class="action-row"><a class="button published-view" href="listing-details.html">View Listing</a><a
+                    class="button secondary published-manage" href="manage-listing.html">Manage Listing</a></div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div><strong>TTU Marketplace</strong>
+            <p>A student-developed marketplace for the Texas Tech community.</p>
+        </div>
+        <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a
+                href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
+        <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or
+            student verification.</p>
+        <p class="copyright">© 2026 Team Beta4</p>
+    </footer>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <noscript>
+        <p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page
+            layouts remain available.</p>
+    </noscript>
+    <dialog id="info-dialog">
+        <div class="dialog-heading">
+            <h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog
+                aria-label="Close dialog">×</button>
+        </div>
+        <div id="info-content"></div>
+    </dialog>
 </body>
+
 </html>

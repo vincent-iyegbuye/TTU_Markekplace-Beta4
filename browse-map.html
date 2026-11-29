@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<!-- Original page responsibility: Franklin. Final integration and interactions: Vincent. See CONTRIBUTIONS.md. -->
+<!-- Franklin. Final integration and interactions -->
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,26 +12,64 @@
   <script src="js/marketplace.js" defer></script>
   <script src="js/app.js" defer></script>
 </head>
+
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
-  <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU Marketplace</a>
-  <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace"></form>
-  <div class="nav-links"><a href="index.html">Marketplace</a><a href="saved.html">Saved</a><a href="messages.html">Messages</a><a href="profile.html">Profile</a></div>
-  <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
-</nav></header>
-<main id="main" class="standard-page map-page">
-<div class="page-intro"><h1>Browse Local Listings</h1><p>Find items for sale near campus. Each star is a sample listing.</p></div>
-<div class="map-frame"><img class="campus-map" src="images/figma/campus-map.png" alt="Map of Lubbock around Texas Tech University. Sample item locations are marked on the map."><div id="map-pins"></div></div><section class="map-list-section"><div class="section-heading"><h2>Listings near campus</h2><label>Pickup location <select id="location-filter"><option value="">All locations</option><option>Student Union Building</option><option>Library Entrance</option><option>Rec Center</option></select></label></div><div class="product-grid" id="nearby-grid"></div><p id="nearby-empty" class="muted" hidden>No available listings match this location.</p></section>
-</main>
-<footer class="site-footer">
-  <div><strong>TTU Marketplace</strong><p>A student-developed marketplace for the Texas Tech community.</p></div>
-  <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
-  <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or student verification.</p>
-  <p class="copyright">© 2026 Team Beta4</p>
-</footer>
-<p id="notice" class="notice" role="status" hidden></p>
-<noscript><p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page layouts remain available.</p></noscript>
-<dialog id="info-dialog"><div class="dialog-heading"><h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close dialog">×</button></div><div id="info-content"></div></dialog>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU
+        Marketplace</a>
+      <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…"
+          aria-label="Search marketplace"></form>
+      <div class="nav-links"><a href="index.html">Marketplace</a><a href="saved.html">Saved</a><a
+          href="messages.html">Messages</a><a href="profile.html">Profile</a></div>
+      <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
+    </nav>
+  </header>
+  <main id="main" class="standard-page map-page">
+    <div class="page-intro">
+      <h1>Browse Local Listings</h1>
+      <p>Find items for sale near campus. Each star is a sample listing.</p>
+    </div>
+    <div class="map-frame"><img class="campus-map" src="images/figma/campus-map.png"
+        alt="Map of Lubbock around Texas Tech University. Sample item locations are marked on the map.">
+      <div id="map-pins"></div>
+    </div>
+    <section class="map-list-section">
+      <div class="section-heading">
+        <h2>Listings near campus</h2><label>Pickup location <select id="location-filter">
+            <option value="">All locations</option>
+            <option>Student Union Building</option>
+            <option>Library Entrance</option>
+            <option>Rec Center</option>
+          </select></label>
+      </div>
+      <div class="product-grid" id="nearby-grid"></div>
+      <p id="nearby-empty" class="muted" hidden>No available listings match this location.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div><strong>TTU Marketplace</strong>
+      <p>A student-developed marketplace for the Texas Tech community.</p>
+    </div>
+    <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a
+        href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
+    <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or
+      student verification.</p>
+    <p class="copyright">© 2026 Team Beta4</p>
+  </footer>
+  <p id="notice" class="notice" role="status" hidden></p>
+  <noscript>
+    <p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page layouts
+      remain available.</p>
+  </noscript>
+  <dialog id="info-dialog">
+    <div class="dialog-heading">
+      <h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog
+        aria-label="Close dialog">×</button>
+    </div>
+    <div id="info-content"></div>
+  </dialog>
 </body>
+
 </html>
