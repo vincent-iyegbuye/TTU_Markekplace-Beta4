@@ -1,75 +1,36 @@
 <!DOCTYPE html>
-<!-- Original page responsibility: Franklin Cobb. Standardized for Milestone 2 integration; see INTEGRATION.md. -->
+<!-- Original page responsibility: Franklin. Final integration and interactions: Vincent. See CONTRIBUTIONS.md. -->
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arrange campus pickup | TTU Marketplace</title>
-<link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TTU Marketplace — a student-built campus marketplace demonstration.">
+  <title>Arrange Campus Pickup | TTU Marketplace</title>
+  <link rel="icon" href="images/figma/cart.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/marketplace.js" defer></script>
+  <script src="js/app.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header>
-<nav class="site-nav" aria-label="Main navigation">
-<a href="index.html">TTU Marketplace</a>
-<form action="index.html" role="search">
-<input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace">
-</form>
-<a href="index.html">Marketplace</a>
-<a href="saved.html">Saved</a>
-<a href="messages.html" aria-current="page">Messages</a>
-<a href="profile.html">Profile</a>
-<a href="create-listing.html">Sell Item</a>
-</nav>
-</header>
-<main id="main" class="standard-page">
-<div class="page-intro">
-<p class="eyebrow">TTU MARKETPLACE</p>
-<h1>Arrange campus pickup.</h1>
-<p>Choose a public location and a time that works for you.</p>
-</div>
-<div class="two-column">
-<section class="panel">
-<h2>Meetup details</h2>
-<form id="pickup-form" class="stack">
-<label>Location<select name="location" required>
-<option>Student Union Building</option>
-<option>Library Entrance</option>
-<option>Rec Center</option>
-</select>
-</label>
-<label>Date<input name="date" type="date" required>
-</label>
-<label>Time<input name="time" type="time" required>
-</label>
-<label>Additional note<textarea name="note" rows="3" maxlength="500" placeholder="I’ll meet you near the main entrance.">
-</textarea>
-</label>
-<p>Choose a busy, well-lit location. This demo saves the request locally and does not contact a seller.</p>
-<button class="button" type="submit">Save meetup request</button>
-</form>
-</section>
-<aside class="panel">
-<p class="eyebrow">ON CAMPUS</p>
-<h2>A convenient place to connect.</h2>
-<img class="campus-map" src="images/basemap-image.png" alt="Illustrated campus map">
-<p>Confirm the details with the seller before meeting.</p>
-</aside>
-</div>
+<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
+  <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU Marketplace</a>
+  <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace"></form>
+  <div class="nav-links"><a href="index.html">Marketplace</a><a href="saved.html">Saved</a><a href="messages.html">Messages</a><a href="profile.html">Profile</a></div>
+  <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
+</nav></header>
+<main id="main" class="standard-page pickup-page">
+<div class="page-intro"><h1>Arrange Campus Pickup</h1><p>Choose a public campus location, date, and time.</p></div>
+<div class="pickup-layout"><form id="pickup-form" class="panel stack"><p class="pickup-item muted" id="pickup-item" hidden></p><label>Location<select name="location"><option>Student Union Building</option><option>Library Entrance</option><option>Rec Center</option></select></label><label>Date<input name="date" type="date" required></label><label>Time<input name="time" type="time" required></label><label>Additional note<textarea name="note" rows="2" maxlength="500" placeholder="I’ll meet you near the main entrance."></textarea></label><p class="student-label">Tip: choose a busy, well-lit campus location.</p><p id="pickup-error" class="form-error" role="alert"></p><button class="button" type="submit">Save Meetup Request</button><p class="field-help">Demo request only; nothing is sent to another student.</p></form><aside class="pickup-location"><h2 id="location-title">Student Union Building</h2><p id="location-description">Central campus · public location</p></aside></div>
 </main>
 <footer class="site-footer">
-<div class="footer-content">
-<p>&copy; 2026 TTU Marketplace · Team Beta4</p>
-<p>A student-developed marketplace for the Texas Tech community.</p>
-<nav aria-label="More pages">
-<a href="browse-map.html">Campus map</a> · <a href="reviews.html">Reviews</a> · <a href="settings.html">Settings</a> · <a href="sign-in.html">Sign in</a>
-</nav>
-<p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, or purchases.</p>
-</div>
+  <div><strong>TTU Marketplace</strong><p>A student-developed marketplace for the Texas Tech community.</p></div>
+  <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
+  <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or student verification.</p>
+  <p class="copyright">© 2026 Team Beta4</p>
 </footer>
-<p id="notice" class="notice" role="status" hidden>
-</p>
-<script src="js/app.js" defer>
-</script>
+<p id="notice" class="notice" role="status" hidden></p>
+<noscript><p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page layouts remain available.</p></noscript>
+<dialog id="info-dialog"><div class="dialog-heading"><h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close dialog">×</button></div><div id="info-content"></div></dialog>
 </body>
 </html>

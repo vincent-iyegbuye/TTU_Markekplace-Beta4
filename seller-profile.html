@@ -1,66 +1,37 @@
 <!DOCTYPE html>
-<!-- Original page responsibility: Jayden. Standardized for Milestone 2 integration; see INTEGRATION.md. -->
+<!-- Original page responsibility: Jayden. Final integration and interactions: Vincent. See CONTRIBUTIONS.md. -->
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Seller profile | TTU Marketplace</title>
-<link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TTU Marketplace — a student-built campus marketplace demonstration.">
+  <title>Seller Profile | TTU Marketplace</title>
+  <link rel="icon" href="images/figma/cart.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/marketplace.js" defer></script>
+  <script src="js/app.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header>
-<nav class="site-nav" aria-label="Main navigation">
-<a href="index.html">TTU Marketplace</a>
-<form action="index.html" role="search">
-<input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace">
-</form>
-<a href="index.html" aria-current="page">Marketplace</a>
-<a href="saved.html">Saved</a>
-<a href="messages.html">Messages</a>
-<a href="profile.html">Profile</a>
-<a href="create-listing.html">Sell Item</a>
-</nav>
-</header>
-<main id="main" class="standard-page">
-<div class="page-intro">
-<p class="eyebrow">TTU MARKETPLACE</p>
-<h1>Meet the seller.</h1>
-<p>A familiar face around campus.</p>
-</div>
-<section class="panel identity">
-<span class="profile-avatar" aria-hidden="true">JP</span>
-<div>
-<h2>Jeffery_price67</h2>
-<p>Demo seller · 4.0 out of 5 · 212 reviews</p>
-<p>Usual meetup: Student Union Building · Member since Aug 2023</p>
-<div class="action-row">
-<a class="button" href="messages.html">Message seller</a>
-<a class="button secondary" href="reviews.html">Read reviews</a>
-</div>
-</div>
-<div class="stat">
-<strong>300</strong>
-<span>Past sales</span>
-</div>
-</section>
-<h2>From this seller</h2>
-<div class="product-grid" id="seller-grid">
-</div>
+<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
+  <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU Marketplace</a>
+  <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace"></form>
+  <div class="nav-links"><a href="index.html">Marketplace</a><a href="saved.html">Saved</a><a href="messages.html">Messages</a><a href="profile.html">Profile</a></div>
+  <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
+</nav></header>
+<main id="main" class="standard-page seller-page">
+<p class="breadcrumb"><a href="index.html">Marketplace</a> / Sellers / <span id="seller-breadcrumb">Jeffery_price67</span></p>
+<section class="panel identity"><span class="profile-avatar" id="seller-initials" aria-hidden="true">JP</span><div class="identity-copy"><h1 id="seller-name">Jeffery_price67</h1><p><span class="student-label">Demo TTU student</span> <span class="stars">★★★★☆</span> <span id="seller-rating">4.0 (212 sample reviews)</span></p><p class="muted" id="seller-info">Usual meetup: Student Union Building · Member since Aug 2023</p><div class="action-row"><a class="button" id="seller-message" href="messages.html?seller=jeffery">Message Seller</a><button class="button secondary" type="button" id="share-profile">Share Profile</button></div></div><div class="stat"><strong id="seller-active-count">4</strong><span>Active Listings</span></div><div class="stat"><strong id="seller-sales">300</strong><span>Sample Past Sales</span></div></section>
+<h2>Active Listings</h2><div class="product-grid" id="seller-grid"></div><section class="seller-reviews"><h2>Reviews</h2><div class="review-pair"><article class="panel"><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><p>Showed up on time at the Student Union and the item matched the listing.</p><p class="muted">Sarah T. · Sample student review</p></article><article class="panel"><p class="stars" aria-label="4 out of 5 stars">★★★★☆</p><p>Easy to message and flexible on pickup time.</p><p class="muted">Priya S. · Sample student review</p></article></div></section>
 </main>
 <footer class="site-footer">
-<div class="footer-content">
-<p>&copy; 2026 TTU Marketplace · Team Beta4</p>
-<p>A student-developed marketplace for the Texas Tech community.</p>
-<nav aria-label="More pages">
-<a href="browse-map.html">Campus map</a> · <a href="reviews.html">Reviews</a> · <a href="settings.html">Settings</a> · <a href="sign-in.html">Sign in</a>
-</nav>
-<p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, or purchases.</p>
-</div>
+  <div><strong>TTU Marketplace</strong><p>A student-developed marketplace for the Texas Tech community.</p></div>
+  <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
+  <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or student verification.</p>
+  <p class="copyright">© 2026 Team Beta4</p>
 </footer>
-<p id="notice" class="notice" role="status" hidden>
-</p>
-<script src="js/app.js" defer>
-</script>
+<p id="notice" class="notice" role="status" hidden></p>
+<noscript><p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page layouts remain available.</p></noscript>
+<dialog id="info-dialog"><div class="dialog-heading"><h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close dialog">×</button></div><div id="info-content"></div></dialog>
 </body>
 </html>

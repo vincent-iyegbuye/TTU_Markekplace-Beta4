@@ -11,7 +11,7 @@
 | Franklin / franklincobb78-wq | [Original map page](https://github.com/vincent-iyegbuye/TTU_Markekplace-Beta4/commit/527cd17), [submitted branch head](https://github.com/vincent-iyegbuye/TTU_Markekplace-Beta4/commit/026a207d7a3e3e370cab5a08f7ab97e7ee06f474) | Browse Map, Campus Pickup, Meetup Confirmation |
 | Jayden / JaydenDavis13918 | [Original uploaded pages](https://github.com/vincent-iyegbuye/TTU_Markekplace-Beta4/commit/fec3d7307fc094acb615b4d6a19077e61bc77cc4) | `product screen.html` and `seller profile.html`, renamed without content changes before the redesign to `listing-details.html` and `seller-profile.html` |
 | Robert / The-Capta1n | [Submitted profile/saved work and earlier history](https://github.com/vincent-iyegbuye/TTU_Markekplace-Beta4/commit/3c8fb007743cc85bf1d07af416b68d43daa35080) | My Profile, Saved Items; his alternate homepage remains available in the original commits while the integrated site retains Vincent's homepage |
-| Matthew | His inspected branch at `96c75091dbfd25b40f23dc48f97b2598a1acc225` contains README only | No submitted page implementation was present. Create Listing, Reviews, and Settings are integration-authored drafts requested by Vincent, not claimed as Matthew's code. |
+| Matthew | His inspected branch at `96c75091dbfd25b40f23dc48f97b2598a1acc225` contains README only | No submitted page implementation was present. Create Listing, Reviews, and Settings were completed during Vincent’s integration, not claimed as Matthew’s code. |
 
 ## What GitHub will show
 
@@ -44,4 +44,4 @@ The team's [Figma Final Prototype](https://www.figma.com/design/SULHIYdyHpElod5j
 | Seller Profile / Public | `411:216` |
 | Manage Listing | `411:324` |
 
-The history repair does not certify a visual match to Figma. See the outstanding differences in [INTEGRATION.md](INTEGRATION.md).
+The later completion pass follows these Figma layouts and adds responsive behavior and browser-local interactions. Intentional demo adaptations and verification results are recorded in [INTEGRATION.md](INTEGRATION.md).

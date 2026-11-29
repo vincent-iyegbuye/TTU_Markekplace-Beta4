@@ -1,86 +1,52 @@
 <!DOCTYPE html>
-<!-- Original page responsibility: Matthew (integration-authored draft). Standardized for Milestone 2 integration; see INTEGRATION.md. -->
+<!-- Original page responsibility: Matthew (integration-authored implementation). Final integration and interactions: Vincent. See CONTRIBUTIONS.md. -->
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Create listing | TTU Marketplace</title>
-<link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TTU Marketplace — a student-built campus marketplace demonstration.">
+  <title>Create a Listing | TTU Marketplace</title>
+  <link rel="icon" href="images/figma/cart.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/marketplace.js" defer></script>
+  <script src="js/app.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header>
-<nav class="site-nav" aria-label="Main navigation">
-<a href="index.html">TTU Marketplace</a>
-<form action="index.html" role="search">
-<input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace">
+<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
+  <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU Marketplace</a>
+  <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace"></form>
+  <div class="nav-links"><a href="index.html">Marketplace</a><a href="saved.html">Saved</a><a href="messages.html">Messages</a><a href="profile.html">Profile</a></div>
+  <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
+</nav></header>
+<main id="main" class="standard-page create-page">
+<div class="page-intro"><h1 id=listing-form-title>Create a Listing</h1><p>Add photos and details so other students know what you’re selling.</p></div>
+<form id="listing-form" class="panel listing-form">
+  <fieldset class="photo-fieldset"><legend>Photos</legend>
+    <div class="photo-slots"><div class="photo-slot"><label for="photo0"><span class="photo-label">Upload photo</span><img alt="Photo 1 preview" hidden><input id="photo0" name="photo0" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Upload photo 1"></label><button type="button" class="remove-photo" data-remove-photo="0" aria-label="Remove photo 1" hidden>×</button></div><div class="photo-slot"><label for="photo1"><span class="photo-label">+</span><img alt="Photo 2 preview" hidden><input id="photo1" name="photo1" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Upload photo 2"></label><button type="button" class="remove-photo" data-remove-photo="1" aria-label="Remove photo 2" hidden>×</button></div><div class="photo-slot"><label for="photo2"><span class="photo-label">+</span><img alt="Photo 3 preview" hidden><input id="photo2" name="photo2" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Upload photo 3"></label><button type="button" class="remove-photo" data-remove-photo="2" aria-label="Remove photo 3" hidden>×</button></div><div class="photo-slot"><label for="photo3"><span class="photo-label">+</span><img alt="Photo 4 preview" hidden><input id="photo3" name="photo3" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Upload photo 4"></label><button type="button" class="remove-photo" data-remove-photo="3" aria-label="Remove photo 4" hidden>×</button></div></div>
+    <p class="field-help">Up to four JPG, PNG, or WebP images, 1 MB each. First photo is your cover.</p>
+  </fieldset>
+  <label class="title-field">Title<input name="title" required maxlength="80" placeholder="e.g., MacBook Air M2"></label>
+  <div class="listing-fields">
+    <label>Category<select name="category" required><option value="">Select category</option><option>Books</option><option>Electronics</option><option>Furniture</option><option>Clothing</option><option>School Supplies</option><option>Dorm &amp; Living</option><option>Other</option></select></label>
+    <label>Price ($)<input name="price" type="number" min="0" max="100000" step="0.01" placeholder="0.00" required></label>
+    <label>Condition<select name="condition" required><option value="">Select condition</option><option>Like New</option><option>Good</option><option>Fair</option></select></label>
+    <label>Preferred pickup spot<select name="location"><option>Student Union Building</option><option>Library Entrance</option><option>Rec Center</option></select></label>
+  </div>
+  <label>Description<textarea name="description" rows="5" required maxlength="2000" placeholder="Describe the item, its condition, and anything a buyer should know."></textarea></label>
+  <p class="form-error" id="listing-error" role="alert"></p>
+  <div class="form-actions"><button class="button secondary" type="button" id="preview-listing">Preview Listing</button><button class="button" type="submit" id="post-listing">Post Listing</button></div>
 </form>
-<a href="index.html">Marketplace</a>
-<a href="saved.html">Saved</a>
-<a href="messages.html">Messages</a>
-<a href="profile.html">Profile</a>
-<a href="create-listing.html" aria-current="page">Sell Item</a>
-</nav>
-</header>
-<main id="main" class="standard-page">
-<div class="page-intro">
-<p class="eyebrow">TTU MARKETPLACE</p>
-<h1>Give it a second home.</h1>
-<p>List something another Red Raider can use.</p>
-</div>
-<section class="panel form-panel">
-<h2 id="listing-form-title">Listing details</h2>
-<form id="listing-form" class="stack">
-<label>Item title<input name="title" type="text" required maxlength=100>
-</label>
-<label>Price ($)<input name="price" type="number" required min=0 max=100000 step=0.01>
-</label>
-<label>Category<select name="category">
-<option>Electronics</option>
-<option>Books</option>
-<option>Furniture</option>
-<option>Clothing</option>
-<option>Dorm &amp; Living</option>
-<option>Other</option>
-</select>
-</label>
-<label>Condition<select name="condition">
-<option>Good</option>
-<option>Like New</option>
-<option>Fair</option>
-</select>
-</label>
-<label>Description<textarea name="description" rows="4" required maxlength="2000">
-</textarea>
-</label>
-<label>Photo<input type="file" name="photo" accept="image/png,image/jpeg,image/webp">
-</label>
-<p class="muted">Optional JPG, PNG, or WebP up to 1 MB. The demo stores your listing in this browser only.</p>
-<label>Meetup area<select name="location">
-<option>Student Union Building</option>
-<option>Library Entrance</option>
-<option>Rec Center</option>
-</select>
-</label>
-<button class="button" type="submit">Save demo listing</button>
-<p id="listing-error" role="alert">
-</p>
-</form>
-</section>
+<dialog id="preview-dialog"><div class="dialog-heading"><h2>Preview your listing</h2><button class="icon-button" type="button" data-close-dialog aria-label="Close preview">×</button></div><div id="listing-preview"></div><button type="button" class="button secondary" data-close-dialog>Continue editing</button></dialog>
 </main>
 <footer class="site-footer">
-<div class="footer-content">
-<p>&copy; 2026 TTU Marketplace · Team Beta4</p>
-<p>A student-developed marketplace for the Texas Tech community.</p>
-<nav aria-label="More pages">
-<a href="browse-map.html">Campus map</a> · <a href="reviews.html">Reviews</a> · <a href="settings.html">Settings</a> · <a href="sign-in.html">Sign in</a>
-</nav>
-<p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, or purchases.</p>
-</div>
+  <div><strong>TTU Marketplace</strong><p>A student-developed marketplace for the Texas Tech community.</p></div>
+  <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
+  <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or student verification.</p>
+  <p class="copyright">© 2026 Team Beta4</p>
 </footer>
-<p id="notice" class="notice" role="status" hidden>
-</p>
-<script src="js/app.js" defer>
-</script>
+<p id="notice" class="notice" role="status" hidden></p>
+<noscript><p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page layouts remain available.</p></noscript>
+<dialog id="info-dialog"><div class="dialog-heading"><h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close dialog">×</button></div><div id="info-content"></div></dialog>
 </body>
 </html>

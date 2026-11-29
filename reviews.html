@@ -1,76 +1,40 @@
 <!DOCTYPE html>
-<!-- Original page responsibility: Matthew (integration-authored draft). Standardized for Milestone 2 integration; see INTEGRATION.md. -->
+<!-- Original page responsibility: Matthew (integration-authored implementation). Final integration and interactions: Vincent. See CONTRIBUTIONS.md. -->
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reviews | TTU Marketplace</title>
-<link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TTU Marketplace — a student-built campus marketplace demonstration.">
+  <title>Reviews | TTU Marketplace</title>
+  <link rel="icon" href="images/figma/cart.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/marketplace.js" defer></script>
+  <script src="js/app.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header>
-<nav class="site-nav" aria-label="Main navigation">
-<a href="index.html">TTU Marketplace</a>
-<form action="index.html" role="search">
-<input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace">
-</form>
-<a href="index.html">Marketplace</a>
-<a href="saved.html">Saved</a>
-<a href="messages.html">Messages</a>
-<a href="profile.html" aria-current="page">Profile</a>
-<a href="create-listing.html">Sell Item</a>
-</nav>
-</header>
-<main id="main" class="standard-page">
-<nav class="account-nav" aria-label="Account">
-<a href="profile.html">My profile</a>
-<a href="saved.html">Saved items</a>
-<a href="reviews.html" aria-current="page">Reviews</a>
-<a href="settings.html">Settings</a>
-</nav>
-<div class="page-intro">
-<p class="eyebrow">TTU MARKETPLACE</p>
-<h1>Campus connections, reviewed.</h1>
-<p>Sample feedback from the marketplace community.</p>
-</div>
-<div class="review-layout">
-<section class="panel">
-<p class="eyebrow">SELLER RATING</p>
-<h2 class="rating-value">4.0 <small>/ 5</small>
-</h2>
-<p>Jeffery_price67 · 212 sample reviews</p>
-<a href="seller-profile.html">View seller profile</a>
-</section>
-<section class="stack">
-<article class="panel">
-<p aria-label="5 out of 5 stars">★★★★★</p>
-<h2>Easy campus pickup</h2>
-<p>Showed up on time at the Student Union and the item matched the listing.</p>
-<p class="muted">Sarah T.</p>
-</article>
-<article class="panel">
-<p aria-label="4 out of 5 stars">★★★★☆</p>
-<h2>Flexible and helpful</h2>
-<p>Easy to message and flexible on pickup time.</p>
-<p class="muted">Priya S.</p>
-</article>
-</section>
+<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
+  <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU Marketplace</a>
+  <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace"></form>
+  <div class="nav-links"><a href="index.html">Marketplace</a><a href="saved.html">Saved</a><a href="messages.html">Messages</a><a href="profile.html">Profile</a></div>
+  <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
+</nav></header>
+<main id="main" class="account-layout">
+<aside class="account-sidebar"><h2>Account</h2><nav aria-label="Account"><a href="profile.html">My Profile</a><a href="saved.html">Saved Items</a><a href="reviews.html" aria-current="page">Reviews</a><a href="settings.html">Settings</a></nav></aside>
+<div class="account-content">
+  <div class="page-intro"><h1>Reviews</h1><p>See feedback from students you’ve traded with.</p></div>
+  <section class="panel rating-summary" aria-label="Sample review ratings"><div><strong class="rating-value">4.8</strong><div class="stars" aria-label="4.8 out of 5 stars">★★★★★</div><p class="muted">12 sample reviews</p></div><dl><div><dt>Item description</dt><dd>4.8</dd></div><div><dt>Communication</dt><dd>4.9</dd></div><div><dt>Pickup</dt><dd>4.7</dd></div><div><dt>Overall</dt><dd>4.8</dd></div></dl></section>
+  <div class="review-layout"><section><div class="tabs" role="tablist" aria-label="Review type"><button id="received-tab" role="tab" aria-selected="true" aria-controls="reviews-panel" data-review-tab="received">Received (8)</button><button id="given-tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="reviews-panel" data-review-tab="given">Given (4)</button></div><div id="reviews-panel" role="tabpanel" aria-labelledby="received-tab" tabindex="0"></div><button id="more-reviews" class="button secondary" type="button">Show all reviews</button></section><aside class="panel recent-activity"><h2>Recent Activity</h2><ul><li><strong>Jayden left a review</strong><span>“Quick pickup and easy to work with.”</span></li><li><strong>You reviewed Alyssa</strong><span>“Item was exactly as described.”</span></li><li><strong>Your rating is 4.8</strong><span>Based on sample student feedback.</span></li></ul><p class="field-help">Sample content for the class demonstration.</p></aside></div>
 </div>
 </main>
 <footer class="site-footer">
-<div class="footer-content">
-<p>&copy; 2026 TTU Marketplace · Team Beta4</p>
-<p>A student-developed marketplace for the Texas Tech community.</p>
-<nav aria-label="More pages">
-<a href="browse-map.html">Campus map</a> · <a href="reviews.html">Reviews</a> · <a href="settings.html">Settings</a> · <a href="sign-in.html">Sign in</a>
-</nav>
-<p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, or purchases.</p>
-</div>
+  <div><strong>TTU Marketplace</strong><p>A student-developed marketplace for the Texas Tech community.</p></div>
+  <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
+  <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or student verification.</p>
+  <p class="copyright">© 2026 Team Beta4</p>
 </footer>
-<p id="notice" class="notice" role="status" hidden>
-</p>
-<script src="js/app.js" defer>
-</script>
+<p id="notice" class="notice" role="status" hidden></p>
+<noscript><p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page layouts remain available.</p></noscript>
+<dialog id="info-dialog"><div class="dialog-heading"><h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close dialog">×</button></div><div id="info-content"></div></dialog>
 </body>
 </html>

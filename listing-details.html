@@ -1,47 +1,35 @@
 <!DOCTYPE html>
-<!-- Original page responsibility: Jayden. Standardized for Milestone 2 integration; see INTEGRATION.md. -->
+<!-- Original page responsibility: Jayden. Final integration and interactions: Vincent. See CONTRIBUTIONS.md. -->
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Listing details | TTU Marketplace</title>
-<link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TTU Marketplace — a student-built campus marketplace demonstration.">
+  <title>Listing Details | TTU Marketplace</title>
+  <link rel="icon" href="images/figma/cart.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/marketplace.js" defer></script>
+  <script src="js/app.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header>
-<nav class="site-nav" aria-label="Main navigation">
-<a href="index.html">TTU Marketplace</a>
-<form action="index.html" role="search">
-<input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace">
-</form>
-<a href="index.html" aria-current="page">Marketplace</a>
-<a href="saved.html">Saved</a>
-<a href="messages.html">Messages</a>
-<a href="profile.html">Profile</a>
-<a href="create-listing.html">Sell Item</a>
-</nav>
-</header>
-<main id="main" class="standard-page">
-<nav class="breadcrumb" aria-label="Breadcrumb">
-<a href="index.html">Marketplace</a> / Listing details</nav>
-<div id="detail-view">
-</div>
-<noscript>Enable JavaScript to view the demo listing.</noscript>
+<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
+  <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU Marketplace</a>
+  <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace"></form>
+  <div class="nav-links"><a href="index.html">Marketplace</a><a href="saved.html">Saved</a><a href="messages.html">Messages</a><a href="profile.html">Profile</a></div>
+  <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
+</nav></header>
+<main id="main" class="standard-page detail-page">
+<p class="breadcrumb"><a href="index.html">Marketplace</a> / <span id="detail-breadcrumb">Listing details</span></p><div id="detail-view"><h1>Listing Details</h1><p>Loading listing…</p></div>
 </main>
 <footer class="site-footer">
-<div class="footer-content">
-<p>&copy; 2026 TTU Marketplace · Team Beta4</p>
-<p>A student-developed marketplace for the Texas Tech community.</p>
-<nav aria-label="More pages">
-<a href="browse-map.html">Campus map</a> · <a href="reviews.html">Reviews</a> · <a href="settings.html">Settings</a> · <a href="sign-in.html">Sign in</a>
-</nav>
-<p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, or purchases.</p>
-</div>
+  <div><strong>TTU Marketplace</strong><p>A student-developed marketplace for the Texas Tech community.</p></div>
+  <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
+  <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or student verification.</p>
+  <p class="copyright">© 2026 Team Beta4</p>
 </footer>
-<p id="notice" class="notice" role="status" hidden>
-</p>
-<script src="js/app.js" defer>
-</script>
+<p id="notice" class="notice" role="status" hidden></p>
+<noscript><p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page layouts remain available.</p></noscript>
+<dialog id="info-dialog"><div class="dialog-heading"><h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close dialog">×</button></div><div id="info-content"></div></dialog>
 </body>
 </html>

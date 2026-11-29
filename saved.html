@@ -1,62 +1,36 @@
 <!DOCTYPE html>
-<!-- Original page responsibility: Robert. Standardized for Milestone 2 integration; see INTEGRATION.md. -->
+<!-- Original page responsibility: Robert. Final integration and interactions: Vincent. See CONTRIBUTIONS.md. -->
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Saved items | TTU Marketplace</title>
-<link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TTU Marketplace — a student-built campus marketplace demonstration.">
+  <title>Saved Items | TTU Marketplace</title>
+  <link rel="icon" href="images/figma/cart.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/marketplace.js" defer></script>
+  <script src="js/app.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header>
-<nav class="site-nav" aria-label="Main navigation">
-<a href="index.html">TTU Marketplace</a>
-<form action="index.html" role="search">
-<input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace">
-</form>
-<a href="index.html">Marketplace</a>
-<a href="saved.html" aria-current="page">Saved</a>
-<a href="messages.html">Messages</a>
-<a href="profile.html">Profile</a>
-<a href="create-listing.html">Sell Item</a>
-</nav>
-</header>
-<main id="main" class="standard-page">
-<nav class="account-nav" aria-label="Account">
-<a href="profile.html">My profile</a>
-<a href="saved.html" aria-current="page">Saved items</a>
-<a href="reviews.html">Reviews</a>
-<a href="settings.html">Settings</a>
-</nav>
-<div class="page-intro">
-<p class="eyebrow">TTU MARKETPLACE</p>
-<h1>Saved for later.</h1>
-<p>Keep your favorite campus finds in one place.</p>
-</div>
-<p id="saved-count" role="status">
-</p>
-<div class="product-grid" id="saved-grid">
-</div>
-<div class="panel" id="empty-saved" hidden>
-<h2>No saved items yet</h2>
-<p>Use Save on a listing to add it here.</p>
-<a class="button" href="index.html#listings">Browse listings</a>
-</div>
+<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
+  <a class="brand" href="index.html"><img src="images/figma/cart.png" width="44" height="44" alt="">TTU Marketplace</a>
+  <form action="index.html" role="search"><input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace"></form>
+  <div class="nav-links"><a href="index.html">Marketplace</a><a href="saved.html" aria-current="page">Saved</a><a href="messages.html">Messages</a><a href="profile.html">Profile</a></div>
+  <a class="button sell-link" href="create-listing.html">+ Sell Item</a>
+</nav></header>
+<main id="main" class="account-layout">
+<aside class="account-sidebar"><h2>Account</h2><nav aria-label="Account"><a href="profile.html">My Profile</a><a href="saved.html" aria-current="page">Saved Items</a><a href="reviews.html">Reviews</a><a href="settings.html">Settings</a></nav></aside>
+<div class="account-content"><p class="breadcrumb"><a href="index.html">Marketplace</a> / Saved Items</p><div class="section-heading"><div><h1>Saved Items</h1><p id="saved-count" class="muted" role="status">Your favorite campus finds.</p></div><a class="button secondary" href="index.html#listings">Browse Marketplace</a></div><div id="saved-grid" class="product-grid"></div><section class="empty-state" id="empty-saved" hidden><h2>Your next find is waiting.</h2><p>Save an item using the heart on any listing.</p><a class="button" href="index.html">Browse listings</a></section></div>
 </main>
 <footer class="site-footer">
-<div class="footer-content">
-<p>&copy; 2026 TTU Marketplace · Team Beta4</p>
-<p>A student-developed marketplace for the Texas Tech community.</p>
-<nav aria-label="More pages">
-<a href="browse-map.html">Campus map</a> · <a href="reviews.html">Reviews</a> · <a href="settings.html">Settings</a> · <a href="sign-in.html">Sign in</a>
-</nav>
-<p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, or purchases.</p>
-</div>
+  <div><strong>TTU Marketplace</strong><p>A student-developed marketplace for the Texas Tech community.</p></div>
+  <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
+  <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or student verification.</p>
+  <p class="copyright">© 2026 Team Beta4</p>
 </footer>
-<p id="notice" class="notice" role="status" hidden>
-</p>
-<script src="js/app.js" defer>
-</script>
+<p id="notice" class="notice" role="status" hidden></p>
+<noscript><p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page layouts remain available.</p></noscript>
+<dialog id="info-dialog"><div class="dialog-heading"><h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close dialog">×</button></div><div id="info-content"></div></dialog>
 </body>
 </html>

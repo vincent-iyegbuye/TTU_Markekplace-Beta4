@@ -1,61 +1,42 @@
 <!DOCTYPE html>
-<!-- Original page responsibility: Hussein. Standardized for Milestone 2 integration; see INTEGRATION.md. -->
+<!-- Original page responsibility: Hussein. Final integration and interactions: Vincent. See CONTRIBUTIONS.md. -->
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Create account | TTU Marketplace</title>
-<link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TTU Marketplace — a student-built campus marketplace demonstration.">
+  <title>Create Account | TTU Marketplace</title>
+  <link rel="icon" href="images/figma/cart.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/marketplace.js" defer></script>
+  <script src="js/app.js" defer></script>
 </head>
-<body>
+<body class="auth-page">
 <a class="skip-link" href="#main">Skip to content</a>
-<header>
-<nav class="site-nav" aria-label="Main navigation">
-<a href="index.html">TTU Marketplace</a>
-<form action="index.html" role="search">
-<input type="search" name="q" placeholder="Search marketplace…" aria-label="Search marketplace">
-</form>
-<a href="index.html">Marketplace</a>
-<a href="saved.html">Saved</a>
-<a href="messages.html">Messages</a>
-<a href="profile.html">Profile</a>
-<a href="create-listing.html">Sell Item</a>
-</nav>
-</header>
-<main id="main" class="standard-page">
-<div class="page-intro">
-<p class="eyebrow">TTU MARKETPLACE</p>
-<h1>Join your campus marketplace.</h1>
-<p>Set up a profile for this browser’s demo.</p>
-</div>
-<section class="panel auth-panel">
-<h2>Create a demo profile</h2>
-<form id="demo-account" class="stack">
-<label>Display name<input name="name" type="text" required maxlength=60 autocomplete=nickname>
-</label>
-<label>Major<input name="major" type="text" maxlength=80>
-</label>
-<label>
-<input type="checkbox" required> I understand this is a class project demo, not a real account.</label>
-<button class="button" type="submit">Create demo profile</button>
-</form>
-<p>Already exploring? <a href="sign-in.html">Sign in</a>
-</p>
+<header class="auth-header"><a class="brand" href="index.html"><img src="images/figma/auth-cart.png" alt="" width="148" height="87">TTU Marketplace</a></header>
+<main id="main" class="auth-main">
+<section class="auth-panel">
+  <h1>Create your account</h1><p class="auth-subtitle">Join the TTU Marketplace community</p>
+  <form id="demo-account" class="auth-form">
+    <label for="name">Full name</label><input id="name" name="name" required maxlength="60" autocomplete="off" placeholder="Your name">
+    <label for="email">Student email</label><input id="email" name="email" type="email" required maxlength="120" autocomplete="off" placeholder="you@ttu.edu">
+    <label for="password">Password</label><div class="password-field"><input id="password" type="password" required minlength="8" maxlength="128" autocomplete="off" placeholder="Use a made-up demo password"><button type="button" class="password-toggle" data-password="password" aria-label="Show password" aria-pressed="false"><img src="images/figma/eye.png" width="24" height="24" alt=""></button></div>
+    <label for="confirmPassword">Confirm password</label><div class="password-field"><input id="confirmPassword" type="password" required minlength="8" maxlength="128" autocomplete="off" placeholder="Re-enter your demo password"><button type="button" class="password-toggle" data-password="confirmPassword" aria-label="Show confirm password" aria-pressed="false"><img src="images/figma/eye.png" width="24" height="24" alt=""></button></div>
+    <p class="form-error" id="auth-error" role="alert"></p>
+    <button class="button" type="submit" disabled>Create Account</button>
+  </form>
+  <p class="auth-switch">Already have an account? <a href="sign-in.html">Log in</a></p>
+  <p class="auth-demo">Demo only. Use made-up details; passwords are never saved or sent.</p>
 </section>
 </main>
 <footer class="site-footer">
-<div class="footer-content">
-<p>&copy; 2026 TTU Marketplace · Team Beta4</p>
-<p>A student-developed marketplace for the Texas Tech community.</p>
-<nav aria-label="More pages">
-<a href="browse-map.html">Campus map</a> · <a href="reviews.html">Reviews</a> · <a href="settings.html">Settings</a> · <a href="sign-in.html">Sign in</a>
-</nav>
-<p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, or purchases.</p>
-</div>
+  <div><strong>TTU Marketplace</strong><p>A student-developed marketplace for the Texas Tech community.</p></div>
+  <nav aria-label="More pages"><a href="browse-map.html">Campus map</a><a href="reviews.html">Reviews</a><a href="settings.html">Settings</a><a href="sign-in.html">Sign in</a></nav>
+  <p class="demo-note">Class project demo. Changes stay in this browser; no real accounts, messages, purchases, or student verification.</p>
+  <p class="copyright">© 2026 Team Beta4</p>
 </footer>
-<p id="notice" class="notice" role="status" hidden>
-</p>
-<script src="js/app.js" defer>
-</script>
+<p id="notice" class="notice" role="status" hidden></p>
+<noscript><p class="noscript-note">Enable JavaScript for demo listings, forms, and saved items. Navigation and page layouts remain available.</p></noscript>
+<dialog id="info-dialog"><div class="dialog-heading"><h2 id="info-title">Information</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close dialog">×</button></div><div id="info-content"></div></dialog>
 </body>
 </html>
